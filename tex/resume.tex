@@ -168,7 +168,11 @@
     \resumeSubheadingTitleOnly
     {Staff Software Engineer - Voice LLM Infrastructure and Product}{Dec 2025 - Present}
     \resumeItemListStart
-      \resumeItemOne{Building the foundational platform for Sierra's generative AI voice services}
+      \resumeItemOne{Established end-to-end conversation cost attribution and delivered ~\$30M/yr in annualized infrastructure savings.}
+      \resumeItemOne{Re-architected high-throughput conversation persistence and multi-region Kubernetes/GPU orchestration for automated data tiering, bin-packing, and zero-downtime fleet scaling.}
+      \resumeItemOne{Overhauled voice AI execution paths and call-level A/B experimentation and eval frameworks to unlock systemic, fleet-wide latency and quality gains across transcription, noise suppression, and turn-taking.}
+      \resumeItemOne{Led the architecture and GA launch of mid-call dynamic voice switching while eliminating single-vendor TTS lock-in through a multi-provider routing and automated evaluation framework.}
+      \resumeItemOne{Set company-wide peak-readiness standards, standardized progressive canary delivery across production, and used production telemetry to kill low-ROI infrastructure bets early.}
     \resumeItemListEnd
 
     \resumeSubheadingCompanyOnly {Confluent}
@@ -198,20 +202,12 @@
       \resumeItemOne{Streamlined microservice deployment through the design and development of a new cloud-agnostic Golang-based Kubernetes deployment engine; eliminating manual Helm deployments, and scaling from 30 to 10000+ deployments/day}
       \resumeItemOne{Developed a unified view of all cluster information through a Golang and ReactJS-based microservice + UI; eliminating manual database commands and reducing manual information stitching from multiple sources}
       \resumeItemOne{Mentored 5 new employees and interviewed numerous candidates to foster a positive and inclusive work environment}
-    \resumeItemListEnd    
+    \resumeItemListEnd
     \resumeSubheading{Microsoft}{Software Engineering Intern - Microsoft Research (BuildXL)}{Jun 2019 - Sep 2019}
     \resumeItemListStart
         \resumeItemOne{Revamped logging infrastructure in distributed build tool to use ProtoBuf schemas for forward/backward compatibility}
         \resumeItemOne{Implemented a caching feature for important log data in RocksDB to speed up log file analyzers between 5x and 200x, allowing software engineers in Windows and Office to gain insights to optimize their distributed builds further}
     \resumeItemListEnd
-    
-    \resumeSubheading{UCLA ScAi Lab}{Undergraduate/Graduate Researcher}{Jan 2018 - Jun 2019}
-    \resumeItemListStart
-        \resumeItemOne{Researched under Dr. Zaniolo and Ariyam Das on real-time streaming DBs, NLP Datalog parsers, and
-        graph visualizations}
-        \resumeItemOne{Built an n-ary And-Or tree parser for faster querying, an NLP tool to parse Datalog and Python profilers for HAT trees}
-    \resumeItemListEnd
-
     \resumeSubheading{Facebook}{Software Engineering Intern - Release To Production Team}{Jun 2018 - Sep 2018}
     \resumeItemListStart
         \resumeItemOne{Merged functionalities of several testing tools to enable automated re-testing and move to the new CI/CT pipeline}
@@ -224,40 +220,29 @@
 \section{Patents and Publications}
 \resumeSubHeadingListStart
 
-  \resumeSubheadingActivityCustom
-  {Patent}{Container Orchestration Using Siloed Availability Zones}{12639100}
+  \resumeItemOne{Patents: Container Orchestration Using Siloed Availability Zones; Ensuring Time Frame for Cloud Software Rollouts; Automated Upgrade in Distributed Computing Environments}
 
-  \resumeSubheadingActivityCustom
-  {Patent}{Ensuring Time Frame for Cloud Software Rollouts}{19/056,415}
-
-  \resumeSubheadingActivityCustom
-  {Patent}{Automated Upgrade in Distributed Computing Environments}{11983524}
-
-  \resumeSubheadingActivityCustom
-  {Publication}{Learn Smart with Less: Building Better Online Decision Trees}{IJCAI 2019}
-
-  \resumeSubheadingActivityCustom
-  {Publication}{ASTRO: A Datalog System for Advanced Stream Reasoning}{CIKM 2018}
+  \resumeItemOne{Publications: Learn Smart with Less (IJCAI 2019); ASTRO (CIKM 2018)}
 
 \resumeSubHeadingListEnd
 
-%-----------PROJECTS-----------------
-\section{Projects}
-\resumeSubHeadingListStart
-
-  \resumeSubItem
-  {Trivia Bot}{Created an automated bot to tackle online trivia games like HQ Trivia, BTQ, and more (Python, Flask, JavaScript)}
-
-  \resumeSubItem
-  {Micromouse}{Designed the PCB and programmed the MCU for an autonomous maze solving robot - (C, C++, Autodesk Eagle)}
-
-  \resumeSubItem
-  {Free Throw Classifier}{Created a classifier for basketball shots using 3 Hexiwears mounted on a user's arm - (Python, C++)}
-
-  \resumeSubItem
-  {C.A.R.M.}{Created a Chrome extension that lets users instantly message anyone else on the same website - (JavaScript, MQTT)}
-
-\resumeSubHeadingListEnd
+%-----------PROJECTS (COMMENTED OUT)-----------------
+% \section{Projects}
+% \resumeSubHeadingListStart
+%
+%   \resumeSubItem
+%   {Trivia Bot}{Created an automated bot to tackle online trivia games like HQ Trivia, BTQ, and more (Python, Flask, JavaScript)}
+%
+%   \resumeSubItem
+%   {Micromouse}{Designed the PCB and programmed the MCU for an autonomous maze solving robot - (C, C++, Autodesk Eagle)}
+%
+%   \resumeSubItem
+%   {Free Throw Classifier}{Created a classifier for basketball shots using 3 Hexiwears mounted on a user's arm - (Python, C++)}
+%
+%   \resumeSubItem
+%   {C.A.R.M.}{Created a Chrome extension that lets users instantly message anyone else on the same website - (JavaScript, MQTT)}
+%
+% \resumeSubHeadingListEnd
 
 %-------------------------------------------
 \end{document}
